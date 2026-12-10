@@ -1,0 +1,161 @@
+<p>
+  x
+</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David Chao · VLD Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: simple student notebook. IDEA: squared exercise book. PICTURE: none needed — the journal is the content.
+   COLOUR and TYPE: white paper, dark ink, blue headings, red date accent; Source Serif 4 + IBM Plex Sans.
+   LAYOUT: short header, About, Course, Journal, Evidence. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf8,#12151b);--paper:light-dark(#fff,#181c24);--ink:light-dark(#1b1f27,#e8e9ec);--mute:light-dark(#5b6270,#a3a9b5);--grid:light-dark(#e3eaf3,#212833);--blue:light-dark(#2c5d9e,#7fa9e0);--red:light-dark(#c8262e,#ff6b6b);--line:light-dark(#d9dde4,#2c3340)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.15;margin:0}
+h2{font-size:clamp(26px,4vw,34px);margin-bottom:14px}h3{font-size:19px}
+.band{padding:clamp(26px,4vw,52px) max(5vw,16px)}.wrap{max-width:860px;margin:0 auto}
+a{color:var(--blue)}p{margin:0 0 12px}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:4px 0}
+nav a{flex:none;text-decoration:none;color:var(--ink);padding:10px 12px;min-height:44px;display:flex;align-items:center;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:var(--grid);outline:none}
+header{background:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;border-bottom:1px solid var(--line)}
+header h1{font-size:clamp(34px,6vw,50px);margin-bottom:8px}
+header p{color:var(--mute);margin:0}
+section+section{border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav><div class="wrap" style="padding-inline:max(5vw,16px);max-width:none">
+<a href="#about">About me</a><a href="#course">Course</a><a href="#journal">Journal</a><a href="#evidence">Evidence</a>
+</div></nav>
+
+<header class="band"><div class="wrap">
+<h1>David Chao</h1>
+<p>G12 VLD Website Portfolio · Class 12C · 2026–2027</p>
+</div></header>
+
+<section class="band" id="about"><div class="wrap">
+<h2>About me</h2>
+<p>I'm David, a Grade 12 student. I want to study applied mathematics or mathematics in university, and I'm interested in quantitative finance. I also play basketball and lead the Billiards Club.</p>
+<p>In VLD I chose to prepare for the TMUA (Test of Mathematics for University Admission). It focuses on logical reasoning and proofs, which is the part of maths I want to get better at. Each session I pick a past paper, set a goal for how many questions to finish, work under time, and review my mistakes.</p>
+</div></section>
+
+<section class="band" id="course"><div class="wrap">
+<h2>Course</h2>
+<p><b>Course:</b> G12 VLD (Virtual Learning &amp; Development)<br><b>Supervisor:</b> Ms. Mikhala Gittens<br><b>My project:</b> TMUA preparation with past papers</p>
+<p>VLD is a self-directed course. You choose what to learn, set your own goal every session, and write a weekly reflection about what you did, what was hard, and what you'll do next. If you're a G10 student thinking about it: it works well if you can plan your own time and actually write your journal every week.</p>
+</div></section>
+
+<style>
+.entry{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:14px}
+.top{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin-bottom:10px}
+.top .d{font-family:"Source Serif 4",serif;font-weight:700;font-size:22px;color:var(--red);white-space:nowrap}
+.top .w{color:var(--mute);font-size:15px}
+.top .s{margin-left:auto;font-size:15px;white-space:nowrap}
+.entry dl{margin:0;display:grid;grid-template-columns:170px minmax(0,1fr);gap:8px 16px}
+.entry dt{font-weight:600;color:var(--blue);font-size:15px}
+.entry dd{margin:0}
+.shots{display:grid;grid-template-columns:minmax(0,220px);gap:12px;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.shots figure{margin:0}.shots button,.folder button{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;cursor:zoom-in}
+.shots img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
+.shots figcaption{font-size:13px;color:var(--mute);margin-top:4px;line-height:1.35}
+button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,900px);max-height:94vh}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+dialog img{display:block;max-width:100%;max-height:84vh;margin:0 auto;border-radius:6px;background:#fff}
+dialog p{color:#fff;text-align:center;margin:8px 0 0}
+dialog .x{position:absolute;top:6px;right:6px;width:44px;height:44px;border-radius:22px;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:24px;cursor:pointer}
+@media(max-width:620px){.entry dl{grid-template-columns:minmax(0,1fr);gap:2px}.entry dd{margin-bottom:8px}.top .s{margin-left:0}}
+</style>
+<section class="band" id="journal"><div class="wrap">
+<h2>Weekly journal</h2>
+<div id="entries"></div>
+</div></section>
+
+<style>
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--paper);border:1px solid var(--line);border-radius:10px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:14px;color:var(--mute)}td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:18px 0}
+.slot{border:1.5px dashed var(--line);border-radius:8px;min-height:120px;display:grid;place-items:center;text-align:center;padding:10px;color:var(--mute);font-size:14px;background:var(--paper)}
+.src{font-size:14.5px;color:var(--mute)}
+</style>
+<section class="band" id="evidence"><div class="wrap">
+<h2>Evidence</h2>
+<table><thead><tr><th>Date</th><th>Paper</th><th style="text-align:right">Questions</th><th style="text-align:right">Score</th></tr></thead><tbody id="log"></tbody></table>
+<p style="margin-top:18px">Each journal entry has a screenshot of the work I did that session. Below is the folder where I keep every past paper I've worked through.</p>
+<figure class="folder" style="margin:12px 0 18px"><button type="button" data-src="https://lh3.googleusercontent.com/d/1Qxv4WsAey87Ef4033lA4aiBMgeLpR5qH" data-cap="My TMUA folder: 2021–2023 Papers 1 and 2"><img referrerpolicy="no-referrer" src="https://lh3.googleusercontent.com/d/1Qxv4WsAey87Ef4033lA4aiBMgeLpR5qH" alt="Screenshot of my TMUA folder with 2021, 2022 and 2023 Papers 1 and 2" style="display:block;width:100%"></button><figcaption style="font-size:13px;color:var(--mute);margin-top:4px">My TMUA folder: 2021–2023 Papers 1 and 2</figcaption></figure>
+<p class="src">Practice questions are from official TMUA past papers by UAT-UK (<a href="https://esat-tmua.ac.uk/about-the-tests/tmua-test/">esat-tmua.ac.uk</a>).</p>
+</div></section>
+
+<dialog id="view"><button class="x" type="button" aria-label="Close">×</button><img referrerpolicy="no-referrer" alt=""><p></p></dialog>
+<script>
+{
+const E=[
+{d:"Sep 14",wk:3,sc:85,p:"2023 Paper 1 (first half)",q:10,
+ did:"Did TMUA practice questions under time. Completed the first half of 2023 Paper 1 (10 questions), focusing on logical reasoning and proof-based problems.",
+ learn:"How to break down non-standard logic questions and check counterexamples quickly.",
+ hard:"Time pressure on multi-step questions. Instead of skipping them, I split them into smaller cases and eliminated wrong options.",
+ next:"Review incorrect questions, write down faster solutions, and do another practice set."},
+{d:"Sep 21",wk:4,sc:88,p:"2023 Paper 2",q:8,
+ did:"Goal: finish 10 questions on TMUA 2023 Paper 2. Actual: I finished 8.",
+ learn:"How to tell sufficient conditions and necessary conditions apart.",
+ hard:"The logic between them is confusing. I used an arrow to show which condition implies the other.",
+ next:"Review incorrect questions, write down faster solutions, and do another practice set."},
+{d:"Oct 5",wk:5,sc:90,p:"2022 Paper 1",q:11,
+ did:"Goal: finish 10 questions on TMUA 2022 Paper 1. Actual: I finished 11.",
+ learn:"Solving problems by drawing.",
+ hard:"It's hard to draw with the right ratio.",
+ next:"Review incorrect questions, write down faster solutions, and do another practice set."},
+{d:"Oct 12",wk:6,sc:89,p:"2022 Paper 2",q:10,
+ did:"Goal: finish 10 questions on TMUA 2022 Paper 2. Actual: I finished 10.",
+ learn:"Finding the wrong step in a proof.",
+ hard:"All the steps look right — the wrong one only has a very small mistake.",
+ next:"Review incorrect questions, write down faster solutions, and do another practice set."},
+{d:"Oct 19",wk:7,sc:95,p:"2021 Paper 1",q:10,
+ did:"Goal: finish the remaining 10 questions on TMUA 2021 Paper 1. Actual: I finished 10.",
+ learn:"What to do when there's a trig function inside a trig function.",
+ hard:"You can't just plug in numbers — you need to think about the graph.",
+ next:"Review incorrect questions, write down faster solutions, and do another practice set."},
+{d:"Nov 16",wk:11,sc:90,p:"2021 Paper 2 (timed)",q:18,
+ did:"Did a timed TMUA 2021 Paper 2 section on evaluating arguments and spotting logical mistakes. Completed 18 questions.",
+ learn:"Spotting hidden assumptions in proofs, like dividing by zero, squaring inequalities, and domain restrictions.",
+ hard:"Finding the exact line where a proof first goes wrong. I tested extreme values at each step to find it.",
+ ev:"Annotated problem set and a list of common proof mistakes.",
+ next:"Put together my error logs from recent practice for the semester review."},
+{d:"Nov 23",wk:13,sc:87,p:"Drills: conditional logic & sequences",q:16,
+ did:"Did drills on my two weak areas, conditional logic and recursive sequences. Completed 16 timed questions.",
+ learn:"Turning “if and only if” statements into contrapositive form to check them faster.",
+ hard:"Staying focused on repetitive hard questions. I used a 3-minute timer for each question so I wouldn't overthink.",
+ next:"Go back to the hard questions I flagged and write clearer step-by-step solutions."},
+{d:"Nov 30",wk:14,sc:80,p:"Flagged hard questions",q:15,
+ did:"Re-did hard TMUA questions I got wrong before, using the 3-minute rule. Re-solved and annotated 15 problems.",
+ learn:"Writing down the domain and conditions first stops careless algebra mistakes later.",
+ hard:"I tend to jump straight into algebra. I made myself spend the first 30 seconds writing out the conditions and testing simple cases.",
+ next:"Look back at Semester 1, collect my best work, and plan my priorities for next semester."}
+];
+const P=['https://lh3.googleusercontent.com/d/115apkv_mulHUlJzMqxs2FZgeJ-WHlcEw', 'https://lh3.googleusercontent.com/d/1UIyFI7hIU7-AikUg7TBxhKo5ngXJPJTA', 'https://lh3.googleusercontent.com/d/1FNuvICCV7IdpoeVUEJLJgJCKcrNebyUG', 'https://lh3.googleusercontent.com/d/1kyezpaqEEROOK1eCNx9c94lO8sSsZwkg', 'https://lh3.googleusercontent.com/d/1N13-DPQNhj8m8YzJXfFPQrCpnqXe7XLf', 'https://lh3.googleusercontent.com/d/1b8ZQCNZ9vntpn3vI4dbhH-6wUVAT182r', 'https://lh3.googleusercontent.com/d/1zJ86G_tMYe83sWhdW6hTwCicRXCR0m2w', 'https://lh3.googleusercontent.com/d/13RyOUX5AA2AIBTpAswdgIFYpbeGGI9OH'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('entries').innerHTML=E.map((e,k)=>`<article class="entry"><div class="top"><span class="d">${esc(e.d)}</span><span class="w">Week ${e.wk} · ${esc(e.p)}</span><span class="s">Score: ${e.sc}/100</span></div><dl>
+<dt>Goal &amp; completed</dt><dd>${esc(e.did)}</dd>
+<dt>What I learned</dt><dd>${esc(e.learn)}</dd>
+<dt>Difficulty &amp; strategy</dt><dd>${esc(e.hard)}</dd>
+${e.ev?`<dt>Evidence</dt><dd>${esc(e.ev)}</dd>`:''}
+<dt>Next step</dt><dd>${esc(e.next)}</dd></dl>
+<div class="shots"><figure><button type="button" data-src="${P[k]}" data-cap="${esc(e.d)} · my work this session"><img referrerpolicy="no-referrer" src="${P[k]}" alt="Screenshot of my TMUA work, ${esc(e.d)}" loading="lazy"></button><figcaption>My work this session</figcaption></figure></div></article>`).join('');
+const dlg=document.getElementById('view');
+document.addEventListener('click',ev=>{const b=ev.target.closest('button[data-src]');if(!b)return;dlg.querySelector('img').src=b.dataset.src;dlg.querySelector('p').textContent=b.dataset.cap;try{dlg.showModal()}catch(_){}});
+dlg.addEventListener('click',ev=>{if(ev.target===dlg||ev.target.closest('.x'))dlg.close()});
+document.getElementById('log').innerHTML=E.map(e=>`<tr><td>${esc(e.d)}</td><td>${esc(e.p)}</td><td class="n">${e.q}</td><td class="n">${e.sc}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
